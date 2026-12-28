@@ -1,21 +1,21 @@
 {
     "schema": 1,
-    "feed_version": "2026.12.21",
-    "generated_at": "2026-12-21T14:59:52+00:00",
+    "feed_version": "2026.12.28",
+    "generated_at": "2026-12-28T16:26:48+00:00",
     "min_plugin_version": "1.0.0",
     "artifacts": {
         "waf_rules": {
             "url": "https://cdn.jsdelivr.net/gh/Digital-Pixel-Sites/dpxl-shield-rules@main/dist/waf-rules.json",
-            "sha256": "0810c0aedbd308f4c9440ce4b410f3046b52e25321bc9dcc3b1a4560fbecd80a",
+            "sha256": "1944ca8016ec3b9c01dbf521d37cf58b20d9266bbc2475b5af8b1bf65c76d052",
             "size": 4668,
             "rules_count": 8
         },
         "geo_db": {
-            "url": "https://github.com/Digital-Pixel-Sites/dpxl-shield-rules/releases/download/geodb-2026-12-21/GeoLite2-Country.mmdb.gz",
-            "sha256": "8020f3f115671df445a4886d07be491f25d6e31711c92b0a6c162571edc13643",
-            "size": 2217627,
-            "db_version": "2026-12-21"
+            "url": "https://github.com/Digital-Pixel-Sites/dpxl-shield-rules/releases/download/geodb-2026-12-28/GeoLite2-Country.mmdb.gz",
+            "sha256": "176831640e13f9d8cfa581d5ddadd5c9eca35b8b8efe879febecf7bfa6497cee",
+            "size": 2216629,
+            "db_version": "2026-12-28"
         }
     },
-    "signature": "PloaGsTMuowYj20S8BS7ygAJydnnnvLpzrh342twVDsDmsMebM76XeHXqs97R90OONRLgu7Gx0AYhcyqzdTqBQ=="
+    "signature": "86eRIyIZqRg+nryhGmao1ra2QMkwz84fF4759w3JQtKJYtt0u/CudK7JxIAVMZ2Lkld4znmw17yl9auIwq1ODQ=="
 }
